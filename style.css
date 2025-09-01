@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background-color: #f3e5d8;
+  --main-color: white;
+  --heading-color: hsl(332, 51%, 32%);
+}
+
+body {
+  background-color: var(--background-color);
+  display: flex;
+  justify-content: center;
+  padding: 5rem;
+  word-spacing: 2px;
+  line-height: 20px;
+}
+
+main {
+  width: 50%;
+  background-color: var(--main-color);
+  border-radius: 12px;
+  padding: 50px;
+  height: auto;
+  max-width: 800px;
+  margin: 1rem;
+}
+
+main img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 2em;
+}
+
+header h1 {
+  font-size: clamp(4vw, 3rem);
+  letter-spacing: 1.2px;
+}
+
+header p {
+  margin-top: 1rem;
+  margin-bottom: 3rem;
+}
+
+.preparation h4 {
+  color: var(--heading-color);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.preparation ul {
+  margin-bottom: 3rem;
+}
+
+.ingredients h5 {
+  font-size: 2rem;
+  color: var(--heading-color);
+  margin-bottom: 1rem;
+}
+
+.ingredients ul {
+  margin-bottom: 2rem;
+}
+
+main hr {
+  margin-bottom: 2rem;
+}
+
+.instructions h5 {
+  font-size: 2rem;
+  color: var(--heading-color);
+  margin-bottom: 1rem;
+}
+
+.instructions span {
+  color: black;
+  font-weight: bold;
+}
+
+.instructions li {
+  margin-bottom: 0.5rem;
+}
+
+.instructions ol {
+  margin-bottom: 1rem;
+}
+
+main li {
+  margin-left: 1rem;
+  padding-left: 20px;
+}
+
+.nutrition {
+  padding: clamp(1rem, 3vw, 5rem);
+}
+
+.nutrition h5 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--heading-color);
+}
+
+.nutrition .nutrition-subheading {
+  margin-bottom: 2rem;
+}
+
+.nutrition .nutrition-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.nutrition .nutrition-container span {
+  color: var(--heading-color);
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+  main {
+    padding: 1rem;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+}
